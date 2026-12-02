@@ -1,9 +1,11 @@
 # Afonso Dias — Portfolio
 
+**Live:** https://aafonsodias.github.io/portfolio/ — repo: https://github.com/aafonsodias/portfolio
+
 A single-page portfolio site for an independent developer. Dark, elegant,
-responsive, and 100% self-contained: plain HTML + CSS + a few lines of vanilla
-JS, with no frameworks, no external fonts, no CDNs, no images, and no trackers.
-The page makes **zero external requests**, so it loads fast anywhere.
+responsive, and self-contained: plain HTML + CSS + a few lines of vanilla JS,
+with no frameworks, no external fonts and no CDNs. Local images only, plus one
+deliberate exception: the footer visit counter (`hits.sh`).
 
 ## What's in this folder
 

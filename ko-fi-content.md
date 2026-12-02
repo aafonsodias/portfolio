@@ -3,7 +3,7 @@
 Everything below is written in English and ready to paste. Anything in
 [square brackets] must be replaced before posting:
 
-- `[your-site-url]` — the URL of the portfolio once it's live
+- `https://aafonsodias.github.io/portfolio/` — the URL of the portfolio once it's live
   (e.g. `https://your-username.github.io/portfolio/`).
 
 Tone notes for future posts: humble, curious, evidence-minded, light humor
@@ -38,7 +38,7 @@ this far — that already puts you in my favorite 1% of the internet.
 
 **Body**
 
-I finally put a proper page online: [your-site-url].
+I finally put a proper page online: https://aafonsodias.github.io/portfolio/.
 
 It's hand-built in plain HTML and CSS — no frameworks, no analytics, no
 external requests. Just text, a few screenshots, and honest status badges.
