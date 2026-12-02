@@ -156,23 +156,29 @@ Valid `data-status` values (colors are automatic): `active`, `development`,
 ## Part 3 — Install it as an app (Windows taskbar icon)
 
 A browser window always shows the browser's icon on the taskbar, so the way to
-get your own gold "A" icon is to install the site as a **web app** (PWA):
+get your own gold "A" icon is to install the site as a **web app** (PWA).
 
-1. A tiny local server serves the site at `http://127.0.0.1:8099/`.
-   It starts automatically at login via
-   `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\portfolio-server.vbs`,
-   which runs `C:\Users\maqui\AppData\Local\Portfolio\serve.py`.
-2. Open the URL in Chrome (it was opened for you once).
-3. Click **Install** in the address bar (or ⋮ → *Cast, save and share* →
-   *Install page as app*), confirm.
-4. The app appears in the Start menu. Right-click it → **Pin to taskbar**.
+It is already installed and pinned on this machine, from the live URL
+`https://aafonsodias.github.io/portfolio/` — no local server needed any more.
+
+To install it on another machine (or after a Chrome reset):
+
+1. Open https://aafonsodias.github.io/portfolio/ in Chrome.
+2. Click **Install** in the address bar (or the **Install app** button on the
+   page, or ⋮ → *Cast, save and share* → *Install page as app*).
+3. Right-click the new taskbar button → **Pin to taskbar**.
 
 Result: its own taskbar button with the gold "A" icon, a clean app window, and
 no tabs — even while it is running.
 
-**Once the site is live on GitHub Pages:** install the web app from that URL
-instead, then delete the startup `.vbs` (and the copy in AppData) — the local
-server is no longer needed.
+### Local preview (optional, no install)
+
+```
+python -m http.server 8099 --directory .
+```
+
+then open `http://127.0.0.1:8099/`. Editing files here does **not** update the
+live site until you commit and push.
 
 ---
 
