@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ======================================================================
+       EDIT ME (SEO)
+       Update the <title> and meta description if you rebrand or rename.
+       ====================================================================== -->
+  <title>Afonso Dias — Independent Developer</title>
+  <meta name="description" content="Portfolio of Afonso Dias, an independent developer in Lisbon building thoughtful, evidence-driven software." />
+  <meta name="author" content="Afonso Dias" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Afonso Dias — Independent Developer" />
+  <meta property="og:description" content="Independent developer in Lisbon building evidence-driven software: Mother, Preço Justo, Protocol, Manga Next." />
+  <!-- EDIT ME (social): make og:image absolute (https://…) once the site has a domain. -->
+  <meta property="og:image" content="assets/portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/portfolio.ico" sizes="any" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0a0c12" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative background: pure CSS gradients and shapes, no images. -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow bg-glow--top"></div>
+    <div class="bg-glow bg-glow--bottom"></div>
+  </div>
+
+  <!-- ======================================================================
+       NAV
+       Links point to sections on this page; no changes needed unless you
+       rename a section.
+       ====================================================================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <!-- EDIT ME (name): appears here and in the hero. -->
+      <a class="nav-brand" href="#top">Afonso&nbsp;Dias<span class="nav-brand-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         HERO — EDIT ME
+         The tagline below is the one line people read first. Keep it short.
+         Location is also editable.
+         ==================================================================== -->
+    <section class="hero container">
+      <img class="hero-avatar" src="assets/portrait.jpg" alt="Portrait of Afonso Dias" width="132" height="132" />
+      <!-- EDIT ME (location): change or remove. -->
+      <p class="hero-kicker">Independent developer · Lisbon, Portugal</p>
+      <h1 class="hero-title">Afonso Dias — <span class="hero-accent">Independent Developer</span></h1>
+      <!-- EDIT ME (bio/tagline): short intro about the kind of software you build. -->
+      <p class="hero-tagline">
+        I build thoughtful, evidence-driven software: claims that come with
+        receipts, tools that explain themselves, and small things that work well.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="#projects">See my work</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        <button class="btn btn--primary" id="install-app" type="button" hidden>Install app</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROJECTS — EDIT ME
+         One <a class="card"> per project. To add a project, copy a card and
+         change the title, description, badge text, data-project value and
+         data-status value. Valid data-status values (styling is automatic):
+         active, development, in-use, prototype, archived.
+         href="#" is a placeholder — point it at the real project page when
+         one exists.
+         ==================================================================== -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Things I build and maintain. Statuses reflect where each project is today, not where I hope it will be.</p>
+
+      <div class="grid">
+        <!-- Project: Mother -->
+        <a class="card" href="#" data-project="mother">
+          <img class="card-thumb" src="assets/mother.png" alt="Mother: live globe view with satellites, aircraft and vessels" loading="lazy" />
+          <div class="card-head">
+            <h3 class="card-title">Mother</h3>
+            <span class="badge" data-status="active">Actively developed</span>
+          </div>
+          <p class="card-desc">Mother tries to make reality explorable, with Earth as the interface: live layers (satellites, flights, ships, hazards, markets), historical knowledge cards, country intelligence and religion workspaces — all built on an evidence graph where every claim links to its source.</p>
+          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <!-- Project: Preço Justo -->
+        <a class="card" href="#" data-project="preco-justo">
+          <img class="card-thumb" src="assets/precojusto.png" alt="Preço Justo: Índice Justo retailer fairness ranking" loading="lazy" />
+          <div class="card-head">
+            <h3 class="card-title">Preço Justo</h3>
+            <span class="badge" data-status="development">In development</span>
+          </div>
+          <p class="card-desc">Consumer price intelligence for Portugal: daily prices from six supermarket chains, shrinkflation detection, and the Índice Justo retailer fairness ranking — every comparison published with its source.</p>
+          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <!-- Project: Protocol -->
+        <a class="card" href="#" data-project="protocol">
+          <img class="card-thumb" src="assets/protocol.svg" alt="Protocol: personal-trainer decision support" loading="lazy" />
+          <div class="card-head">
+            <h3 class="card-title">Protocol</h3>
+            <span class="badge" data-status="development">In development</span>
+          </div>
+          <p class="card-desc">A personal-trainer decision-support system: structured assessments, safety screening, and a deterministic exercise-prescription engine that flags missing data instead of guessing.</p>
+          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <!-- Project: Manga Next -->
+        <a class="card" href="#" data-project="manga-next">
+          <img class="card-thumb" src="assets/manganext.png" alt="Manga Next: bookmarks become a reading list" loading="lazy" />
+          <div class="card-head">
+            <h3 class="card-title">Manga Next</h3>
+            <span class="badge" data-status="in-use">In use / active</span>
+          </div>
+          <p class="card-desc">A Chrome extension that turns your manga bookmarks into a reading list: where you stopped, which series have new chapters, and where to read officially. No account, seven languages, five-second undo.</p>
+          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <!-- Project: PickMeUpGacha (codename Hearthline) -->
+        <a class="card" href="#" data-project="pickmeupgacha">
+          <img class="card-thumb" src="assets/hearthline.svg" alt="Hearthline: Godot prototype about indirect preparation" loading="lazy" />
+          <div class="card-head">
+            <h3 class="card-title">PickMeUpGacha</h3>
+            <span class="badge" data-status="prototype">Prototype · playable</span>
+          </div>
+          <p class="card-desc">Codename Hearthline — a Godot prototype about indirect preparation and explainable autonomous combat: you set the plan and conditions, five inhabitants interpret them. Verified playable checkpoints, honest odds, no money anywhere.</p>
+          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT — EDIT ME
+         Portrait + short bio. Replace the portrait at assets/portrait.jpg.
+         ==================================================================== -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About</h2>
+      <div class="about">
+        <img class="about-portrait" src="assets/portrait.jpg" alt="Afonso Dias" width="360" height="360" loading="lazy" />
+        <div class="about-text">
+          <p>
+            I'm Afonso, an independent developer based in Lisbon. I build small,
+            honest software: a live map of Earth that shows its sources, a price
+            watchdog for Portuguese supermarkets, a prescription tool for personal
+            trainers, a manga tracker, and the occasional game prototype.
+          </p>
+          <p>
+            Most of my work starts from the same question — <em>who says so, and
+            when?</em> That's why my projects favour receipts over claims, plain
+            HTML over frameworks, and tools that explain themselves. If a thing I
+            built tells you something, I want to be able to show you why.
+          </p>
+          <p>
+            I'm open to collaborations and to hard questions. The fastest way to
+            reach me is email.
+          </p>
+          <ul class="about-facts">
+            <li>Lisbon, Portugal</li>
+            <li>Building Mother &amp; Preço Justo</li>
+            <li>Open to collaboration</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACT — EDIT ME
+         Replace the placeholder email below and the GitHub URL if it differs.
+         The Ko-fi URL is real. All links open in a new tab where sensible.
+         ==================================================================== -->
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Questions, ideas, or evidence worth sharing — my inbox is open.</p>
+
+      <ul class="contact-list">
+        <li>
+          <!-- Ko-fi (real link) -->
+          <a class="contact-item" href="https://ko-fi.com/aafonsodias" target="_blank" rel="noopener">
+            <span class="contact-name">Ko-fi</span>
+            <span class="contact-value">ko-fi.com/aafonsodias</span>
+            <span class="contact-hint">Support the work</span>
+          </a>
+        </li>
+        <li>
+          <!-- GitHub (placeholder URL — EDIT ME) -->
+          <a class="contact-item" href="https://github.com/aafonsodias" target="_blank" rel="noopener">
+            <span class="contact-name">GitHub</span>
+            <span class="contact-value">github.com/aafonsodias</span>
+            <span class="contact-hint">Code &amp; experiments</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-item" href="mailto:aafonsodias@gmail.com">
+            <span class="contact-name">Email</span>
+            <span class="contact-value">aafonsodias@gmail.com</span>
+            <span class="contact-hint">Say hello</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER — EDIT ME
+       Update the name and year here. The site deliberately shows 2026.
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Afonso Dias</p>
+      <p class="footer-note">
+        Hand-built with plain HTML &amp; CSS — no frameworks, no trackers.
+        <img class="visits" src="https://hits.sh/aafonsodias.github.io/portfolio.svg?label=visits&amp;color=e6c07b&amp;labelColor=0a0c12" alt="Visitor count" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" />
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Progressive enhancement: fade cards in as they scroll into view.
+    // The site is fully readable with JavaScript disabled.
+    (function () {
+      if (!('IntersectionObserver' in window)) { return; }
+      document.documentElement.classList.add('js');
+      var cards = document.querySelectorAll('.card');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
+      cards.forEach(function (card) { io.observe(card); });
+
+      // Installable web app: register the service worker over http(s) only.
+      if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+        navigator.serviceWorker.register('sw.js');
+      }
+
+      // Show an "Install app" button when the browser offers installation.
+      (function () {
+        var btn = document.getElementById('install-app');
+        if (!btn) { return; }
+        var deferred = null;
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferred = e;
+          btn.hidden = false;
+        });
+        btn.addEventListener('click', function () {
+          if (!deferred) { return; }
+          deferred.prompt();
+          if (deferred.userChoice) {
+            deferred.userChoice.then(function () {
+              deferred = null;
+              btn.hidden = true;
+            });
+          }
+        });
+        window.addEventListener('appinstalled', function () { btn.hidden = true; });
+      })();
+    })();
+  </script>
+</body>
+</html>
