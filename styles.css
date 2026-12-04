@@ -492,6 +492,15 @@ html.js .card.is-visible {
   color: var(--muted);
   vertical-align: middle;
   margin-left: 6px;
+  white-space: nowrap;
+}
+
+.visits-eye {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.15em;
+  fill: currentColor;
+  opacity: 0.75;
 }
 
 /* --- Responsive ---------------------------------------------------------- */

@@ -222,7 +222,10 @@
       <p>© 2026 Afonso Dias</p>
       <p class="footer-note">
         Hand-built with plain HTML &amp; CSS — no frameworks, no trackers.
-        <span class="visits" id="visits" hidden>· <span id="visits-count">—</span> visits</span>
+        <span class="visits" id="visits" hidden>
+          <svg class="visits-eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-5 0-9 4.5-9 7s4 7 9 7 9-4.5 9-7-4-7-9-7zm0 11a4 4 0 110-8 4 4 0 010 8z"/></svg>
+          <span id="visits-all">—</span> · today <span id="visits-today">—</span>
+        </span>
       </p>
     </div>
   </footer>
@@ -272,18 +275,19 @@
         window.addEventListener('appinstalled', function () { btn.hidden = true; });
       })();
 
-      // Self-hosted visit counter (same origin, no third parties).
+      // Self-hosted visitor counter: unique visitors by IP, all-time + today.
       (function () {
         var wrap = document.getElementById('visits');
-        var out = document.getElementById('visits-count');
-        if (!wrap || !out || !/^https?:$/.test(location.protocol)) { return; }
+        var allTime = document.getElementById('visits-all');
+        var todayEl = document.getElementById('visits-today');
+        if (!wrap || !allTime || !todayEl || !/^https?:$/.test(location.protocol)) { return; }
         fetch('api/hits', { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (data) {
-            if (data && typeof data.hits === 'number') {
-              out.textContent = data.hits.toLocaleString();
-              wrap.hidden = false;
-            }
+            if (!data || typeof data.all_time !== 'number') { return; }
+            allTime.textContent = data.all_time.toLocaleString();
+            todayEl.textContent = (data.today || 0).toLocaleString();
+            wrap.hidden = false;
           })
           .catch(function () { /* the counter is optional; never break the page */ });
       })();
