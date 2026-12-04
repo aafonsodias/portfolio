@@ -59,6 +59,7 @@ What you'll find there:
   flags missing data instead of guessing.
 - **Manga Next** — a Chrome extension that turns your manga bookmarks into a
   reading list. No account, seven languages, five-second undo.
+  Get it: https://chromewebstore.google.com/detail/manga-next/npnbapjfmoeemohhpnoidblfpkgmplcc
 - **PickMeUpGacha** (codename Hearthline) — a Godot prototype about indirect
   preparation and explainable autonomous combat. Playable checkpoints, honest
   odds, no money anywhere.
