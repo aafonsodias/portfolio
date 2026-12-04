@@ -96,15 +96,15 @@
           <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
         </a>
 
-        <!-- Project: Preço Justo -->
-        <a class="card" href="#" data-project="preco-justo">
+        <!-- Project: Preço Justo — live demo -->
+        <a class="card" href="https://lifestyle-eur-veterinary-witnesses.trycloudflare.com/" target="_blank" rel="noopener" data-project="preco-justo">
           <img class="card-thumb" src="assets/precojusto.png" alt="Preço Justo: Índice Justo retailer fairness ranking" loading="lazy" />
           <div class="card-head">
             <h3 class="card-title">Preço Justo</h3>
             <span class="badge" data-status="development">In development</span>
           </div>
           <p class="card-desc">Consumer price intelligence for Portugal: daily prices from six supermarket chains, shrinkflation detection, and the Índice Justo retailer fairness ranking — every comparison published with its source.</p>
-          <span class="card-link">View project <span class="card-arrow" aria-hidden="true">→</span></span>
+          <span class="card-link">Open live site <span class="card-arrow" aria-hidden="true">→</span></span>
         </a>
 
         <!-- Project: Protocol -->
@@ -222,7 +222,7 @@
       <p>© 2026 Afonso Dias</p>
       <p class="footer-note">
         Hand-built with plain HTML &amp; CSS — no frameworks, no trackers.
-        <img class="visits" src="https://hits.sh/aafonsodias.github.io/portfolio.svg?label=visits&amp;color=e6c07b&amp;labelColor=0a0c12" alt="Visitor count" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" />
+        <span class="visits" id="visits" hidden>· <span id="visits-count">—</span> visits</span>
       </p>
     </div>
   </footer>
@@ -270,6 +270,22 @@
           }
         });
         window.addEventListener('appinstalled', function () { btn.hidden = true; });
+      })();
+
+      // Self-hosted visit counter (same origin, no third parties).
+      (function () {
+        var wrap = document.getElementById('visits');
+        var out = document.getElementById('visits-count');
+        if (!wrap || !out || !/^https?:$/.test(location.protocol)) { return; }
+        fetch('api/hits', { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (data && typeof data.hits === 'number') {
+              out.textContent = data.hits.toLocaleString();
+              wrap.hidden = false;
+            }
+          })
+          .catch(function () { /* the counter is optional; never break the page */ });
       })();
     })();
   </script>

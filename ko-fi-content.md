@@ -53,6 +53,7 @@ What you'll find there:
 - **Preço Justo** — consumer price intelligence for Portugal: daily prices
   from six supermarket chains, shrinkflation detection, and the Índice Justo
   fairness ranking. Every comparison published with its source.
+  Live now: https://lifestyle-eur-veterinary-witnesses.trycloudflare.com/
 - **Protocol** — a personal-trainer decision-support system: structured
   assessments, safety screening, and a deterministic prescription engine that
   flags missing data instead of guessing.

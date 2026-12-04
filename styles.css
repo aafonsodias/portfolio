@@ -487,9 +487,11 @@ html.js .card.is-visible {
 }
 
 .visits {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
   vertical-align: middle;
   margin-left: 6px;
-  opacity: 0.9;
 }
 
 /* --- Responsive ---------------------------------------------------------- */
