@@ -503,6 +503,35 @@ html.js .card.is-visible {
   opacity: 0.75;
 }
 
+/* --- Product films ------------------------------------------------------- */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.video-card { margin: 0; }
+
+.video-card video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #000;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.video-card figcaption {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.video-card figcaption strong { color: var(--text); }
+
 /* --- Responsive ---------------------------------------------------------- */
 
 @media (max-width: 640px) {
