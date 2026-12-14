@@ -1,4 +1,4 @@
-﻿# Ko-fi content for Afonso Dias
+# Ko-fi content for Afonso Dias
 
 Everything below is written in English and ready to paste. Anything in
 [square brackets] must be replaced before posting:
@@ -50,8 +50,8 @@ What you'll find there:
   plus historical knowledge cards, country intelligence and religion
   workspaces, built on an evidence graph where every claim links to its
   source. Actively developed.
-- **PreÃ§o Justo** â€” consumer price intelligence for Portugal: daily prices
-  from six supermarket chains, shrinkflation detection, and the Ãndice Justo
+- **Poupim** — consumer price intelligence for Portugal: the same product
+  compared across six supermarket chains, shrinkflation detection, and a
   fairness ranking. Every comparison published with its source.
   Live now: https://barrel-usage-discretion-vancouver.trycloudflare.com/
 - **Protocol** â€” a personal-trainer decision-support system: structured
