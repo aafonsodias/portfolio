@@ -53,7 +53,7 @@ What you'll find there:
 - **Poupim** — consumer price intelligence for Portugal: the same product
   compared across six supermarket chains, shrinkflation detection, and a
   fairness ranking. Every comparison published with its source.
-  Live now: https://products-commodities-year-varying.trycloudflare.com/
+  Live now: https://precojusto.taild132d6.ts.net/
 - **Protocol** â€” a personal-trainer decision-support system: structured
   assessments, safety screening, and a deterministic prescription engine that
   flags missing data instead of guessing.
